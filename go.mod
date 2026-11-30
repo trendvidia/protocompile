@@ -3,7 +3,7 @@ module github.com/trendvidia/protocompile
 go 1.26.2
 
 require (
-	github.com/bmatcuk/doublestar/v4 v4.10.4
+	github.com/bmatcuk/doublestar/v4 v4.10.7
 	github.com/google/go-cmp v0.7.0
 	github.com/petermattis/goid v0.0.0-20260113132338-7c7de50cc741
 	github.com/pmezard/go-difflib v1.0.0
